@@ -1,0 +1,151 @@
+Model,Year,Price_EUR,Power_hp,Displacement_L,Weight_kg,Consumption_L100km,CO2_Emissions_gkm,Top_Speed_kmh,Acceleration_0_100s,Segment,Fuel,Gearbox
+Lexus ES 300h (2019),2019,35400,127,1.4,1546,6.1,140,171,14.3,Sedan,Hybrid,Automatic
+Nissan Micra IG-T 92 (2019),2019,27700,80,1.4,1191,5.4,129,156,14.8,City car,Petrol,Manual
+Cupra Formentor 2.0 TSI 310 (2026),2026,47800,167,2.0,1650,7.0,162,186,12.7,SUV,Petrol,Automatic
+Peugeot 508 1.5 BlueHDi (2024),2024,50300,239,2.1,1586,7.5,204,214,10.7,Sedan,Diesel,Automatic
+Mercedes C220d (2023),2023,49600,199,1.9,1479,6.6,166,200,11.6,Sedan,Diesel,Automatic
+Opel Corsa 1.5 Diesel (2018),2018,31300,118,1.2,1046,4.8,128,174,14.2,City car,Diesel,Manual
+Hyundai Ioniq Hybrid (2025),2025,38600,142,1.6,1301,5.7,133,180,12.7,Sedan,Hybrid,Automatic
+Land Rover Evoque D200 (2021),2021,56600,247,1.6,1901,8.1,218,212,10.1,SUV,Diesel,Automatic
+Volkswagen Golf 8 2.0 TDI (2019),2019,51300,190,1.9,1609,7.0,190,195,11.8,Sedan,Diesel,Automatic
+BMW 330i M Sport (2026),2026,49500,217,1.5,1579,7.9,177,202,11.3,Sedan,Petrol,Automatic
+Renault Austral E-Tech 200 (2026),2026,48600,164,1.9,1553,5.2,115,189,13.5,SUV,Hybrid,Automatic
+Fiat 500 1.0 Hybrid (2018),2018,28800,111,1.1,1033,4.4,108,171,13.7,City car,Hybrid,Manual
+Skoda Fabia 1.0 TSI (2020),2020,29700,98,1.3,1026,5.4,132,163,14.6,City car,Petrol,Automatic
+Seat Ibiza 1.0 TSI (2020),2020,29100,73,1.2,1138,5.6,134,153,14.8,City car,Petrol,Automatic
+MG3 Hybrid+ (2023),2023,30300,97,1.4,1054,4.0,90,173,14.8,City car,Hybrid,Automatic
+Skoda Octavia 2.0 TDI (2021),2021,44900,185,1.6,1457,6.8,173,193,11.8,Sedan,Diesel,Automatic
+BMW X3 xDrive20d (2025),2025,54900,248,1.6,1670,7.9,210,223,9.7,SUV,Diesel,Automatic
+Ford Focus 1.5 EcoBlue (2026),2026,41300,151,1.4,1222,5.0,132,194,12.5,Sedan,Diesel,Manual
+Toyota Corolla 2.0 Hybrid (2021),2021,40400,154,1.6,1425,5.2,122,176,13.2,Sedan,Hybrid,Automatic
+Nissan Qashqai 1.3 Mild Hybrid (2018),2018,50000,205,2.2,1745,6.1,136,195,11.6,SUV,Hybrid,Automatic
+Dacia Sandero Stepway (2025),2025,33500,70,1.4,1092,6.1,138,165,14.8,City car,Petrol,Manual
+Toyota RAV4 2.5 Hybrid (2025),2025,49700,198,2.1,1712,6.5,143,192,12.2,SUV,Hybrid,Automatic
+Renault Clio V TCe 90 (2022),2022,30100,84,1.3,1120,5.1,111,161,14.8,City car,Petrol,Manual
+Volkswagen Tiguan 2.0 TDI (2019),2019,46700,189,2.6,1640,6.9,171,185,12.6,SUV,Diesel,Automatic
+Mercedes GLC 220d 4Matic (2020),2020,63100,310,1.7,1826,8.8,234,228,8.1,SUV,Diesel,Automatic
+BMW X5 xDrive30d (2023),2023,52800,237,2.2,1631,7.2,188,208,10.1,SUV,Diesel,Automatic
+Kia Sportage 1.6 CRDi (2024),2024,50100,192,2.4,1918,8.2,215,192,13.0,SUV,Diesel,Automatic
+Cupra Formentor 2.0 TSI 310 (2026),2026,50900,203,1.5,1911,7.9,183,198,12.4,SUV,Petrol,Automatic
+Peugeot 208 BlueHDi 100 (2026),2026,25800,68,1.2,1122,5.2,132,163,14.8,City car,Diesel,Manual
+Hyundai i20 1.0 T-GDi (2025),2025,35000,111,1.0,1179,6.4,148,184,13.6,City car,Petrol,Automatic
+Toyota Yaris Cross 116h (2026),2026,37500,105,1.3,1258,4.6,110,175,13.6,City car,Hybrid,Automatic
+Citroen C3 1.5 BlueHDi (2022),2022,34300,100,1.2,1130,5.0,129,166,14.1,City car,Diesel,Manual
+Kia Ceed 1.5 T-GDi (2022),2022,40500,141,2.1,1410,7.5,178,187,13.3,Sedan,Petrol,Manual
+Skoda Fabia 1.0 TSI (2024),2024,30500,76,1.4,1234,5.4,130,158,14.8,City car,Petrol,Automatic
+Honda Jazz 1.5 i-MMD (2026),2026,32700,102,1.0,1198,3.9,90,164,13.9,City car,Hybrid,Automatic
+Mercedes GLE 300d (2024),2024,47800,169,2.2,1722,7.0,181,182,13.7,SUV,Diesel,Automatic
+Mercedes C220d (2023),2023,39100,143,2.1,1474,6.1,164,177,13.9,Sedan,Diesel,Automatic
+Toyota Yaris 1.5 Hybrid (2026),2026,39200,127,1.4,1164,4.3,106,182,13.9,City car,Hybrid,Automatic
+Dacia Sandero Stepway (2018),2018,23700,95,1.0,1115,6.1,149,164,14.8,City car,Petrol,Manual
+Ford Fiesta 1.0 EcoBoost (2020),2020,35100,134,1.2,1223,6.6,151,188,13.1,City car,Petrol,Manual
+Jeep Compass 1.6 Multijet (2022),2022,39100,143,2.2,1622,7.0,184,181,14.1,SUV,Diesel,Manual
+Alfa Romeo Giulia 2.2 JTD (2020),2020,39000,147,1.8,1454,6.1,164,172,13.9,Sedan,Diesel,Automatic
+Volvo S60 B5 (2018),2018,48400,208,1.6,1514,5.8,131,203,11.6,Sedan,Hybrid,Automatic
+Mazda 2 1.5 Skyactiv-G (2021),2021,32500,100,1.1,1243,4.7,108,163,14.8,City car,Hybrid,Manual
+Kia Rio 1.2 DPI (2019),2019,32500,84,1.0,1050,5.4,127,154,14.8,City car,Petrol,Manual
+Skoda Octavia 2.0 TDI (2022),2022,35900,129,1.9,1177,5.5,140,176,13.7,Sedan,Diesel,Automatic
+Kia Sportage 1.6 CRDi (2023),2023,47700,206,1.8,1755,7.7,204,197,11.6,SUV,Diesel,Automatic
+Ford Kuga 2.5 FHEV (2019),2019,49700,203,3.0,1918,7.5,170,184,12.2,SUV,Hybrid,Automatic
+BMW 320d xDrive (2018),2018,46500,217,1.5,1630,6.6,176,204,10.9,Sedan,Diesel,Automatic
+Dacia Duster 1.5 Blue dCi (2023),2023,62300,274,2.7,1909,8.3,216,216,10.6,SUV,Diesel,Manual
+Mercedes E220d (2024),2024,43000,156,2.2,1490,6.5,165,183,13.3,Sedan,Diesel,Automatic
+Audi Q5 40 TDI Quattro (2025),2025,51700,224,1.6,1569,6.1,154,205,10.7,SUV,Diesel,Automatic
+Peugeot 308 1.2 PureTech 130 (2022),2022,43400,189,1.8,1280,7.2,170,196,10.4,Sedan,Petrol,Automatic
+Peugeot 208 1.2 PureTech (2019),2019,28400,96,1.4,1106,6.2,145,166,14.8,City car,Petrol,Manual
+Audi Q3 35 TDI (2023),2023,35000,115,2.3,1676,6.2,169,171,14.8,SUV,Diesel,Automatic
+Renault Megane 1.5 Blue dCi (2022),2022,47400,205,1.6,1461,7.0,186,194,10.7,Sedan,Diesel,Manual
+Volkswagen Polo 1.0 TSI (2024),2024,31800,89,1.3,1063,5.6,128,157,14.8,City car,Petrol,Automatic
+Citroen C3 1.5 BlueHDi (2019),2019,30800,88,1.4,1291,5.5,150,163,14.7,City car,Diesel,Manual
+MG3 Hybrid+ (2021),2021,30500,84,1.0,1116,4.1,91,159,14.8,City car,Hybrid,Automatic
+Alfa Romeo Giulia 2.2 JTD (2024),2024,49400,211,1.7,1413,6.6,181,214,11.3,Sedan,Diesel,Automatic
+Peugeot 5008 2.0 BlueHDi (2025),2025,53500,216,2.3,1848,7.5,192,199,11.1,SUV,Diesel,Automatic
+Dacia Sandero Eco-G 100 (2024),2024,31000,92,1.4,1073,5.6,134,163,14.2,City car,Petrol,Manual
+Peugeot 208 1.2 PureTech (2024),2024,30000,90,1.3,1019,5.4,121,169,14.6,City car,Petrol,Manual
+VW Polo 1.6 TDI (2018),2018,29700,136,1.4,1065,5.1,134,187,12.8,City car,Diesel,Manual
+Ford Focus 1.5 EcoBlue (2019),2019,36500,115,2.1,1541,6.1,159,169,14.1,Sedan,Diesel,Manual
+Audi A1 Sportback 30 TFSI (2020),2020,28200,88,1.3,1068,6.2,138,165,14.4,City car,Petrol,Automatic
+BMW 520d Touring (2021),2021,42700,153,1.8,1311,5.8,150,181,13.0,Sedan,Diesel,Automatic
+Jeep Compass 1.6 Multijet (2020),2020,45600,148,2.0,1684,7.2,191,166,14.1,SUV,Diesel,Manual
+Toyota Yaris Cross 116h (2023),2023,28100,70,1.1,1124,4.4,98,174,14.8,City car,Hybrid,Automatic
+Audi A6 40 TDI (2021),2021,37600,163,1.5,1349,6.7,179,191,12.5,Sedan,Diesel,Automatic
+Mazda CX-5 2.2 Skyactiv-D (2019),2019,37900,146,2.5,1728,7.0,180,177,14.0,SUV,Diesel,Automatic
+Suzuki Swift 1.2 Hybrid (2025),2025,33000,94,1.0,1013,4.1,98,159,13.6,City car,Hybrid,Manual
+Mazda CX-5 2.2 Skyactiv-D (2024),2024,52600,234,2.7,1614,7.2,185,197,9.5,SUV,Diesel,Automatic
+Hyundai Tucson 1.6 T-GDi Hybrid (2026),2026,54100,205,2.3,1880,7.4,166,197,11.9,SUV,Hybrid,Automatic
+Mazda 3 2.0 e-Skyactiv X (2025),2025,42700,140,1.6,1533,6.5,158,172,14.0,Sedan,Hybrid,Manual
+Audi A3 Sportback 35 TFSI (2019),2019,47500,168,1.8,1526,7.5,179,199,12.6,Sedan,Petrol,Automatic
+Peugeot 5008 2.0 BlueHDi (2018),2018,45900,195,2.7,1605,6.6,174,196,11.7,SUV,Diesel,Automatic
+Peugeot 508 1.5 BlueHDi (2022),2022,46100,171,1.6,1500,6.3,164,183,12.5,Sedan,Diesel,Automatic
+Hyundai i20 1.0 T-GDi (2024),2024,36000,123,1.1,1139,6.0,130,178,12.7,City car,Petrol,Automatic
+Volkswagen Golf 8 2.0 TDI (2021),2021,44500,208,1.7,1433,6.8,177,206,11.2,Sedan,Diesel,Automatic
+Volvo XC60 B4 Diesel (2018),2018,46000,205,1.9,2043,7.5,193,189,12.9,SUV,Diesel,Automatic
+Dacia Sandero Eco-G 100 (2023),2023,30500,82,1.3,1140,5.8,134,157,14.8,City car,Petrol,Manual
+Kia Rio 1.2 DPI (2019),2019,34000,102,1.5,1088,5.7,133,163,13.8,City car,Petrol,Manual
+Toyota Corolla 2.0 Hybrid (2018),2018,39400,163,1.4,1406,6.0,144,187,13.1,Sedan,Hybrid,Automatic
+Audi A4 35 TDI (2022),2022,43500,155,1.8,1491,6.3,165,182,12.7,Sedan,Diesel,Automatic
+Seat Ibiza 1.0 TSI (2021),2021,31000,86,1.5,1129,5.6,132,161,14.3,City car,Petrol,Automatic
+Skoda Kodiaq 2.0 TDI (2020),2020,56800,234,2.1,1683,7.9,205,207,10.3,SUV,Diesel,Automatic
+Ford Fiesta 1.0 EcoBoost (2023),2023,30100,105,1.5,1141,6.0,134,176,14.3,City car,Petrol,Manual
+Nissan Micra IG-T 92 (2025),2025,35400,83,1.0,1183,6.7,152,162,14.8,City car,Petrol,Manual
+BMW 520d Touring (2020),2020,39700,159,2.2,1413,6.4,182,189,12.9,Sedan,Diesel,Automatic
+Lexus ES 300h (2023),2023,39000,115,1.8,1604,6.1,142,168,14.8,Sedan,Hybrid,Automatic
+BMW X5 xDrive30d (2026),2026,49600,184,1.5,1748,6.7,174,187,13.0,SUV,Diesel,Automatic
+Mercedes C300e Hybrid (2023),2023,40500,137,1.8,1441,5.4,125,167,13.6,Sedan,Hybrid,Automatic
+Dacia Duster 1.5 Blue dCi (2019),2019,50300,184,1.8,1699,7.5,191,184,12.8,SUV,Diesel,Manual
+Renault Austral E-Tech 200 (2018),2018,48700,188,2.4,1891,6.9,159,185,13.9,SUV,Hybrid,Automatic
+Hyundai Ioniq Hybrid (2020),2020,42300,181,2.1,1470,6.1,150,186,12.3,Sedan,Hybrid,Automatic
+Suzuki Swift 1.2 Hybrid (2018),2018,30200,109,1.1,1139,4.7,115,173,14.1,City car,Hybrid,Manual
+Mini Cooper 1.5 (2024),2024,33000,101,1.3,1112,5.5,135,161,13.6,City car,Petrol,Automatic
+Lexus NX 350h (2023),2023,49100,198,2.8,1630,6.0,139,199,11.6,SUV,Hybrid,Automatic
+Peugeot 3008 1.5 BlueHDi (2024),2024,43000,138,1.8,1816,7.1,185,177,14.1,SUV,Diesel,Automatic
+Volkswagen Polo 1.0 TSI (2025),2025,31400,100,1.2,1144,5.9,135,163,14.1,City car,Petrol,Automatic
+Honda Jazz 1.5 i-MMD (2020),2020,31400,97,1.0,975,3.9,94,170,14.3,City car,Hybrid,Automatic
+Mini Cooper 1.5 (2020),2020,33300,93,1.4,1122,5.2,119,174,14.5,City car,Petrol,Automatic
+Audi A6 40 TDI (2024),2024,39800,141,1.9,1384,6.2,157,183,13.1,Sedan,Diesel,Automatic
+Volvo XC60 B4 Diesel (2023),2023,50900,207,2.5,1867,7.9,205,199,11.0,SUV,Diesel,Automatic
+Opel Corsa 1.5 Diesel (2018),2018,30900,110,1.1,1043,5.3,141,171,13.6,City car,Diesel,Manual
+Ford Kuga 2.5 FHEV (2023),2023,59000,271,2.0,1585,7.1,164,222,8.5,SUV,Hybrid,Automatic
+Peugeot 3008 1.5 BlueHDi (2020),2020,50200,200,2.0,1770,7.7,200,199,11.9,SUV,Diesel,Automatic
+Toyota Yaris 1.5 Hybrid (2026),2026,38400,127,1.4,1096,4.5,116,188,12.7,City car,Hybrid,Automatic
+Honda Civic 2.0 e:HEV (2025),2025,40600,127,1.5,1324,5.5,136,178,14.5,Sedan,Hybrid,Automatic
+Volkswagen Passat 2.0 TDI (2023),2023,49800,203,1.8,1400,6.9,174,198,11.9,Sedan,Diesel,Automatic
+Hyundai Tucson 1.6 T-GDi Hybrid (2022),2022,49100,232,2.2,1634,7.1,163,206,10.5,SUV,Hybrid,Automatic
+BMW 320d xDrive (2019),2019,42100,169,1.6,1557,7.1,192,187,12.4,Sedan,Diesel,Automatic
+Porsche Macan 2.0 (2021),2021,45000,162,1.5,2024,8.0,182,179,14.2,SUV,Petrol,Automatic
+Renault Clio E-Tech 145 (2025),2025,34900,122,1.4,997,4.1,95,176,13.3,City car,Hybrid,Automatic
+Skoda Kodiaq 2.0 TDI (2022),2022,52000,229,2.2,1611,7.1,191,209,11.0,SUV,Diesel,Automatic
+Volvo S60 B5 (2019),2019,42800,170,1.7,1579,5.8,139,186,12.6,Sedan,Hybrid,Automatic
+Audi Q3 35 TDI (2018),2018,64300,307,1.8,1763,7.8,202,231,7.7,SUV,Diesel,Automatic
+Volkswagen Passat 2.0 TDI (2022),2022,40900,127,1.9,1544,6.2,170,179,14.1,Sedan,Diesel,Automatic
+Audi A3 Sportback 35 TFSI (2026),2026,46800,160,2.1,1297,6.6,160,181,12.3,Sedan,Petrol,Automatic
+Peugeot 308 1.2 PureTech 130 (2023),2023,52900,209,1.5,1388,7.4,170,205,10.0,Sedan,Petrol,Automatic
+Mazda 2 1.5 Skyactiv-G (2024),2024,33400,108,1.3,1137,4.5,101,164,14.4,City car,Hybrid,Manual
+Mercedes C300e Hybrid (2026),2026,39900,123,2.1,1493,6.2,145,172,14.4,Sedan,Hybrid,Automatic
+Kia Ceed 1.5 T-GDi (2018),2018,37300,164,2.1,1455,6.4,151,181,12.5,Sedan,Petrol,Manual
+VW Polo 1.6 TDI (2025),2025,36400,102,1.3,1231,5.1,133,175,13.9,City car,Diesel,Manual
+Honda Civic 2.0 e:HEV (2024),2024,48300,215,1.7,1391,5.8,135,205,10.9,Sedan,Hybrid,Automatic
+Nissan Qashqai 1.3 Mild Hybrid (2021),2021,49600,174,1.9,1880,6.2,153,190,14.0,SUV,Hybrid,Automatic
+Honda CR-V 2.0 i-MMD (2020),2020,45600,186,3.0,1656,7.0,166,191,12.2,SUV,Hybrid,Automatic
+Renault Clio E-Tech 145 (2025),2025,36100,108,1.3,1272,5.4,132,173,14.2,City car,Hybrid,Automatic
+BMW 330i M Sport (2019),2019,35000,155,2.1,1317,7.2,167,185,12.3,Sedan,Petrol,Automatic
+Lexus NX 350h (2026),2026,44800,156,2.1,1690,6.1,137,184,12.7,SUV,Hybrid,Automatic
+BMW X3 xDrive20d (2025),2025,51800,194,2.0,1777,7.5,199,183,12.4,SUV,Diesel,Automatic
+Fiat 500 1.0 Hybrid (2024),2024,32900,103,1.1,1124,4.6,105,165,14.8,City car,Hybrid,Manual
+Porsche Macan 2.0 (2022),2022,50800,211,1.7,1909,8.5,200,196,11.7,SUV,Petrol,Automatic
+Renault Clio V TCe 90 (2024),2024,35400,126,1.3,1114,5.9,134,185,13.0,City car,Petrol,Manual
+Audi A4 35 TDI (2025),2025,45900,168,2.1,1512,6.6,168,185,13.0,Sedan,Diesel,Automatic
+Audi Q5 40 TDI Quattro (2022),2022,57600,274,2.3,1669,8.0,209,217,8.8,SUV,Diesel,Automatic
+Volkswagen Tiguan 2.0 TDI (2024),2024,58800,250,2.8,1628,7.1,188,211,9.4,SUV,Diesel,Automatic
+Cupra Leon 2.0 TSI 245 (2025),2025,47300,144,2.2,1474,6.4,144,180,13.2,Sedan,Petrol,Automatic
+Land Rover Evoque D200 (2024),2024,48200,194,1.9,1592,6.9,178,196,11.5,SUV,Diesel,Automatic
+Mazda 3 2.0 e-Skyactiv X (2023),2023,45500,183,1.8,1335,5.9,139,191,11.2,Sedan,Hybrid,Manual
+Cupra Leon 2.0 TSI 245 (2026),2026,49900,178,1.8,1632,7.8,176,194,13.4,Sedan,Petrol,Automatic
+Mercedes GLE 300d (2026),2026,48500,174,2.3,1643,7.0,193,195,13.4,SUV,Diesel,Automatic
+Honda CR-V 2.0 i-MMD (2025),2025,53000,210,1.9,1459,6.2,143,200,10.7,SUV,Hybrid,Automatic
+Peugeot 208 BlueHDi 100 (2025),2025,38700,112,1.3,978,4.4,117,178,14.0,City car,Diesel,Manual
+Mercedes E220d (2024),2024,46800,203,2.2,1417,6.7,176,210,11.3,Sedan,Diesel,Automatic
+Mercedes GLC 220d 4Matic (2020),2020,38900,168,1.9,2067,7.7,196,174,14.3,SUV,Diesel,Automatic
+Audi A1 Sportback 30 TFSI (2020),2020,32700,110,1.3,1264,5.8,134,170,14.1,City car,Petrol,Automatic
+Renault Megane 1.5 Blue dCi (2025),2025,38000,120,2.2,1527,6.9,184,180,14.3,Sedan,Diesel,Manual
+Toyota RAV4 2.5 Hybrid (2018),2018,46700,170,1.7,1785,6.4,145,184,13.8,SUV,Hybrid,Automatic
